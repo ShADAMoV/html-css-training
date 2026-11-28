@@ -71,7 +71,13 @@ input[type='file'] {
 /*RESET END*/
 
 body {
-    background-color: #F7F8FC;
+    --page-bg: #16804A;
+
+    background-color: var(--page-bg);
+}
+
+body:has(#winter:target) {
+    --page-bg: #2563EB;
 }
 
 .tarif {
@@ -127,27 +133,18 @@ body {
     width: 116px;
     height: 42px;
     border-radius: 10px;
-    border: 1px solid #E0E2EC;
-    background-color: #FFFFFF;
+    border: 1px solid var(--button-border-color, #E0E2EC);
+    background-color: var(--button-bg);
     justify-content: center;
     align-items: center;
-    text-decoration: underline;
     font-weight: 600;
     font-size: 13px;
     line-height: 100%;
-    color: #64677E;
+    color: #FFFFFF;
 }
 
-.buttons__button--summer {
-    color: #FFFFFF;
-    background-color: #16804A;
-    border-color: #E0E2EC;
-}
-
-.buttons__button--winter {
-    color: #FFFFFF;
-    background-color: #2563EB;
-    border-color: #2563EB;
+.buttons__button:any-link {
+    text-decoration: underline;
 }
 
 .tarif__cards {
@@ -164,7 +161,7 @@ body {
     display: flex;
     flex-direction: column;
     position: relative;
-    background-color: #FFFFFF;
+    background-color: var(--card-bg);
     border: 2px solid #E0E2EC;
     padding: 50px 20px 20px;
     border-radius: 10px;
