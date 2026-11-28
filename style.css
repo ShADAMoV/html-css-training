@@ -1,0 +1,173 @@
+/*RESET*/
+* {
+	padding: 0px;
+	margin: 0px;
+	border: none;
+    font-family: Inter;
+}
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+a, a:link, a:visited  {
+    text-decoration: none;
+}
+a:hover  {
+    text-decoration: none;
+}
+aside, nav, footer, header, section, main {
+	display: block;
+}
+h1, h2, h3, h4, h5, h6, p {
+    font-size: inherit;
+	font-weight: inherit;
+}
+ul, ul li {
+	list-style: none;
+}
+img {
+	vertical-align: top;
+}
+img, svg {
+	max-width: 100%;
+	height: auto;
+}
+address {
+  font-style: normal;
+}
+input, textarea, button, select {
+	font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    background-color: transparent;
+}
+input::-ms-clear {
+	display: none;
+}
+textarea {
+	resize: vertical;
+}
+button, input[type="submit"] {
+    display: inline-block;
+    box-shadow: none;
+    background-color: transparent;
+    background: none;
+    cursor: pointer;
+}
+button::-moz-focus-inner {
+	padding: 0;
+	border: 0;
+}
+label {
+	cursor: pointer;
+}
+legend {
+	display: block;
+}
+input[type='file'] {
+	max-width: 100%;
+}
+/*RESET END*/
+
+body {
+    background-color: #F7F8FC;
+}
+
+.tarif {
+    display: flex;
+    padding: 50px 30px;
+    justify-content: center;
+    width: 100vw;
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+}
+
+.top-block {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.top-block__title {
+    font-weight: 600;
+    font-size: 11px;
+    line-height: 150%;
+    color: #242539;
+}
+
+.top-block__subtitle {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 150%;
+    color: #242539;
+}
+
+.top-block__text {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: #64677E;
+}
+
+.tarif__buttons {
+    margin-top: 25px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.buttons__button {
+    display: flex;
+    width: 116px;
+    height: 42px;
+    border-radius: 10px;
+    border: 1px solid #E0E2EC;
+    background-color: #FFFFFF;
+    justify-content: center;
+    align-items: center;
+    text-decoration: underline;
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 100%;
+    color: #64677E;
+}
+
+.buttons__button--summer {
+    color: #FFFFFF;
+    background-color: #16804A;
+    border-color: #E0E2EC;
+}
+
+.buttons__button--winter {
+    color: #FFFFFF;
+    background-color: #2563EB;
+    border-color: #2563EB;
+}
+
+.tarif__cards {
+    margin-top: 25px;
+}
+
+.cards {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: #FFFFFF;
+    border: 2px solid #E0E2EC;
+    padding: 50px 20px 20px;
+    border-radius: 10px;
+}
+
+
